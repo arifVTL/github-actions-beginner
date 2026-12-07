@@ -1,4 +1,10 @@
-def welcome():
-    return "Hello Arif! Welcome to DevOps CI/CD Pipeline."
+from flask import Flask
 
-print(welcome())
+app = Flask(__name__)
+
+@app.route("/")
+def welcome():
+    return "Hello Arif! My First CI/CD Deployment!"
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
